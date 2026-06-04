@@ -1,0 +1,20 @@
+# data - way too big for git, lives on the drive link instead
+cig_ps/
+cig_ps.zip
+
+# python env / caches
+.venv/
+__pycache__/
+*.pyc
+
+# training artifacts (checkpoints, logs, cleaned label cache)
+outputs/
+*.pt
+
+# notebook builder + one-off diagnostics - local scratch, not the deliverable
+build_notebook.py
+overfit_test.py
+realistic_check.py
+
+# macos
+.DS_Store
